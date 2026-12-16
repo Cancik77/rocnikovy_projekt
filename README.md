@@ -22,6 +22,14 @@ Prozatím nemam hotové.
 **Odkaz na video:**
 Prozatím nemam hotové.
 
+### **Blokové schéma** 
+[ WiFi Router ] <-- WiFi --> [ Raspberry Pi Pico 2 W ] --> [ 1.8" LCD ST7735 ]
+
+                                     |
+
+                                     --> [USB - C napájeni]
+
+
 ### **Schéma zapojení**
 
 | Pico 2 W Pin | LCD Pin | Funkce |
@@ -102,12 +110,5 @@ Všechny externí zdroje jsou citovány dle normy ČSN ISO 690.
  
 https://www.youtube.com/watch?v=_ouzuI_ZPLs
 
-
-### **Blokové schéma** 
-[ WiFi Router ] <-- WiFi --> [ Raspberry Pi Pico 2 W ] --> [ 1.8" LCD ST7735 ]
-
-                                     |
-
-                                     --> [USB - C napájeni]
 
 
