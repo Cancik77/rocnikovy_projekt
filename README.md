@@ -84,29 +84,6 @@ Projekt zpracovávám samostatně ,ale Radim se se spolužákem který ma stejn�
 
 Všechny externí zdroje jsou citovány dle normy ČSN ISO 690.
 
-### **Hardware a datasheety**
-
-1. WAVESHARE. *Pico-LCD-1.8 Wiki*. [online]. 2023 [cit. 2026-12-16]. Dostupné z: https://www.waveshare.com/wiki/Pico-LCD-1.8
-
-2. RASPBERRY PI FOUNDATION. *Raspberry Pi Pico 2 W Datasheet*. [online]. 2024 [cit. 2026-12-16]. Dostupné z: https://datasheets.raspberrypi.com/picow/pico-2-w-datasheet.pdf
-
-### **Software a dokumentace**
-
-3. MicroPython. *Quick reference for the RP2*. [online]. 2024 [cit. 2026-12-16]. Dostupné z: https://docs.micropython.org/en/latest/rp2/quickref.html
-
-4. MicroPython. *network - network configuration*. [online]. 2024 [cit. 2026-12-16]. Dostupné z: https://docs.micropython.org/en/latest/library/network.html
-
-### **Tutoriály a video návody**
-
-5. WAVESHARE. *How to use Pico-LCD-1.8 with Raspberry Pi Pico*. YouTube video. [online]. 2023 [cit. 2026-12-16]. Dostupné z: https://www.youtube.com/watch?v=DO_PLN_LINK1
-
-6. CORE ELECTRONICS. *Raspberry Pi Pico W WiFi with MicroPython Tutorial*. YouTube video. [online]. 2024 [cit. 2026-12-16]. Dostupné z: https://www.youtube.com/watch?v=DO_PLN_LINK2
-
-7. DRONEBOT WORKSHOP. *Soldering Headers to Raspberry Pi Pico*. YouTube video. [online]. 2022 [cit. 2026-12-16]. Dostupné z: https://www.youtube.com/watch?v=DO_PLN_LINK3
-
-8. RANDOM NERD TUTORIALS. *Raspberry Pi Pico: ST7735 1.8" TFT Display*. [online]. 2023 [cit. 2026-12-16]. Dostupné z: https://randomnerdtutorials.com/raspberry-pi-pico-st7735/
-
-## 5. Struktura repozitáře
  
 https://www.youtube.com/watch?v=_ouzuI_ZPLs
 
