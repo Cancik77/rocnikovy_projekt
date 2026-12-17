@@ -13,9 +13,9 @@ Cílem projektu je vytvořit přenosné zařízení pro zobrazování výsledků
 K 17.12 2027 je dokončen hardware, funkční inicializace LCD displeje a připojení k WiFi síti. Zařízení se úspěšně připojí k AP a vypíše IP adresu na displej. Zobrazuje testovací fotbalový zápas. 
 
 ### **Fotodokumentace**
-![Raspberry Pi Pico 2W s LCD 1.8 v krabičce](./docs/img/pico_lcd_krabicka.jpg)
-![Displej s IP adresou](./docs/img/wifi_ip.jpg)
-![Zobrazení zápasu](./docs/img/zapas.jpg)
+![Raspberry Pi Pico 2W s LCD 1.8 v krabičce](Image.jpg)
+![Displej s IP adresou](Image-2.jpg)
+![Zobrazení zápasu](Image-3.jpg)
 
 ### **Video ukázka**
 Prozatím nemam hotové.
