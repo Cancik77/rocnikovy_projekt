@@ -4,7 +4,7 @@
 **Autor:** Maxmilian Čančara  
 **Školní rok:** 2026/2027   
 
-## 1. Cíl projektu / Zadání
+## 1. Cíl projektu 
 
 Cílem projektu je vytvořit přenosné zařízení pro zobrazování výsledků fotbalových zápasů na LCD displeji pomocí Raspberry Pi Pico 2 W. Zařízení využívá integrovanou WiFi pro připojení k internetu a zobrazí zkrácené názvy týmů, aktuální skóre. 
 
